@@ -7,7 +7,7 @@ This document of websocket events for `api`.
 | `ws://localhost:8000` | ![Local](https://img.shields.io/badge/Local-blue)
 
 
-## Server specific information
+# Server specific information
 
 Auth
 
@@ -20,3 +20,16 @@ Query
 | Name | Type | Data Type | Description |
 | ---- | ---- | --------- | ----------- |
 | lang | optional | `string` | specify language (`en` or `ja`) |
+
+##### Example
+
+```jsonc
+{
+  auth: {
+    token: "bearer token"
+  },
+  query: {
+    lang: "ja"
+  }
+}
+```
